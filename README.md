@@ -8,10 +8,6 @@ Official REST and WebSocket API documentation for MetaAPI: https://metaapi.cloud
 
 This bot is deployed using Heroku.
 
-# Demonstration 🎥
-
-![ezgif-4-a2f4e1b1a1](https://user-images.githubusercontent.com/54332223/180027398-36ddf07b-0f22-4589-9e02-8bd4031dc27b.gif)
-
 # Installation ⚒️
 
 Prerequisites:
@@ -21,8 +17,6 @@ Prerequisites:
 - MetaAPI Account (https://app.metaapi.cloud/sign-up)
 - Heroku Account (https://signup.heroku.com/)
 - Heroku CLI (https://devcenter.heroku.com/articles/heroku-cli#pre-requisites)
-
-***YouTube Demonstration:*** https://www.youtube.com/watch?v=QTCco30M3BY&t=5s
 
 **(For Window Users: It is recommended to use a Git Bash terminal for installation)**
 
@@ -90,8 +84,5 @@ If at any point you decide to make a change to any of the environment variables,
 - Calculate risk-to-reward using stop loss and take profit and display size in pips and profit/loss (USD)
 - Place up to two take profits and use half position size for each to maintain the risk-to-reward ratio
 - Future Features: Trade confirmation, multiple TPs, trailing stop loss
-
-# License 📝
-&copy; 2022 Tosin Ogunjobi. All rights reserved.
 
 Licensed under the MIT license.
